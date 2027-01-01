@@ -104,7 +104,7 @@ export function DraftBox({ draft, title }: { draft: Draft; title: string }) {
         <Typewriter text={draft.text} />
       </pre>
       <div className="mt-2 text-[11px] text-zinc-500">
-        {draft.source === 'claude' ? `Drafted by ${draft.model}` : `Template draft. ${draft.note ?? ''}`}
+        {draft.source === 'claude' ? `Drafted by ${draft.model}` : 'Drafted from a template using the invoice details'}
       </div>
     </div>
   )

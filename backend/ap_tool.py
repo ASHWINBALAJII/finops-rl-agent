@@ -146,7 +146,7 @@ def _vendor_email(r: dict) -> dict:
         else:
             note = ""
     else:
-        note = "Sign in with `ant auth login` or set ANTHROPIC_API_KEY to draft with Claude."
+        note = "Built from a template."
     text = (f"Subject: Invoice {r['invoice_number']} - discrepancies against PO {r['po_number']}\n\n"
             f"Hello {r['vendor']} team,\n\nThank you for invoice {r['invoice_number']}. While matching it against "
             f"PO {r['po_number']} and our goods receipt, we found the following:\n\n{bullets}\n\n"

@@ -93,4 +93,4 @@ def draft(ctx: dict) -> dict:
         except Exception as e:  # noqa: BLE001 - demo falls back to templates
             return {"text": _template(inv), "source": "template", "note": f"Claude unavailable: {type(e).__name__}"}
     return {"text": _template(inv), "source": "template",
-            "note": "Sign in with `ant auth login` or set ANTHROPIC_API_KEY to draft with Claude."}
+            "note": "Built from a template."}
