@@ -180,7 +180,7 @@ def _regex_extract(text: str) -> dict:
     out = {"number": "", "vendor": "", "tax": 0.0, "total": 0.0, "lines": []}
     for raw in text.splitlines():
         line = raw.strip()
-        if not line:
+        if not line or len(line) > 300:  # skip empty and very long lines (keeps the regex fast)
             continue
         low = line.lower()
         m = re.search(r"(invoice\s*(no|number|#)?)[:\s#]+([A-Z0-9\-/]+)", line, re.I)
