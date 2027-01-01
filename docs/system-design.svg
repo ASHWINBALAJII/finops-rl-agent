@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="910" viewBox="0 0 1500 910">
+<defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#a8998a"/></marker></defs>
+<rect width="1500" height="910" fill="#f8f2e7"/>
+<text x="40" y="58" font-family="Georgia,'Times New Roman',serif" font-size="32" fill="#3b3631" text-anchor="start" letter-spacing="0" font-weight="400">Collections Copilot · system design</text>
+<text x="40" y="88" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11" fill="#8a7d6e" text-anchor="start" letter-spacing="0" font-weight="400">peakflo demo · React UI -&gt; FastAPI -&gt; risk model + Q-learning + bandit -&gt; Claude drafts · trained offline on a simulator</text>
+<line x1="40" y1="110" x2="1460" y2="110" stroke="#e4d9c7"/>
+<line x1="40" y1="230" x2="1460" y2="230" stroke="#e4d9c7"/>
+<text x="62" y="144" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="0" font-weight="400">0</text>
+<text x="86" y="144" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="1.4" font-weight="400">CLIENT</text>
+<text x="86" y="162" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">REACT 19 · VITE :5173</text>
+<text x="86" y="175" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">TAILWIND · FRAMER-MOTION</text>
+<line x1="40" y1="350" x2="1460" y2="350" stroke="#e4d9c7"/>
+<text x="62" y="264" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="0" font-weight="400">1</text>
+<text x="86" y="264" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="1.4" font-weight="400">API</text>
+<text x="86" y="282" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">FASTAPI · UVICORN :8000</text>
+<text x="86" y="295" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">VITE PROXIES /API</text>
+<line x1="40" y1="490" x2="1460" y2="490" stroke="#e4d9c7"/>
+<text x="62" y="384" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="0" font-weight="400">2</text>
+<text x="86" y="384" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="1.4" font-weight="400">SERVICES</text>
+<text x="86" y="402" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">PER-REQUEST LOGIC</text>
+<line x1="40" y1="650" x2="1460" y2="650" stroke="#e4d9c7"/>
+<text x="62" y="524" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="0" font-weight="400">3</text>
+<text x="86" y="524" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="1.4" font-weight="400">MODELS</text>
+<text x="86" y="542" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">IN MEMORY,</text>
+<text x="86" y="555" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">LOADED AT STARTUP</text>
+<rect x="40" y="650" width="1420" height="190" fill="#f0e5d2"/>
+<line x1="40" y1="840" x2="1460" y2="840" stroke="#e4d9c7"/>
+<text x="62" y="684" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="0" font-weight="400">4</text>
+<text x="86" y="684" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="1.4" font-weight="400">OFFLINE TRAINING</text>
+<text x="86" y="702" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">PYTHON TRAIN.PY</text>
+<text x="86" y="715" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="9" fill="#8a7d6e" text-anchor="start" letter-spacing="1" font-weight="400">~10 S ON A LAPTOP</text>
+<rect x="330.0" y="135" width="200" height="70" rx="4" fill="#ecdfca"/>
+<text x="430" y="159" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">AR WORKSPACE</text>
+<text x="430" y="178" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">invoice form · aging CSV</text>
+<text x="430" y="193" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">-&gt; action, tone, draft</text>
+<rect x="610.0" y="135" width="200" height="70" rx="4" fill="#ecdfca"/>
+<text x="710" y="159" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">AP WORKSPACE</text>
+<text x="710" y="178" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">PO · receipt · invoice</text>
+<text x="710" y="193" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">editor + paste text</text>
+<rect x="890.0" y="135" width="200" height="70" rx="4" fill="#ecdfca"/>
+<text x="990" y="159" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">PORTFOLIO</text>
+<text x="990" y="178" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">worklist · policy</text>
+<text x="990" y="193" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">tone · risk dashboards</text>
+<rect x="1170.0" y="135" width="200" height="70" rx="4" stroke="#a8998a" stroke-dasharray="4 3" fill="#f8f2e7"/>
+<text x="1270" y="159" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">FINANCE USER</text>
+<text x="1270" y="178" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">types inputs,</text>
+<text x="1270" y="193" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">pastes documents</text>
+<path d="M1170.0 170 H1094.0" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="330.0" y="255" width="760" height="75" rx="4" fill="#ecdfca"/>
+<text x="346.0" y="279" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="start" letter-spacing="1.6" font-weight="400">FASTAPI · API.PY</text>
+<rect x="346.0" y="298" width="105.7" height="18" rx="2" fill="#1a9a86"/>
+<text x="398.835" y="310.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">POST /ar/score</text>
+<rect x="460.7" y="298" width="105.7" height="18" rx="2" fill="#1a9a86"/>
+<text x="513.505" y="310.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">POST /ar/batch</text>
+<rect x="575.3" y="298" width="105.7" height="18" rx="2" fill="#ee6a55"/>
+<text x="628.1750000000001" y="310.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">POST /ap/match</text>
+<rect x="690.0" y="298" width="118.5" height="18" rx="2" fill="#ee6a55"/>
+<text x="749.25" y="310.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">POST /ap/extract</text>
+<rect x="817.5" y="298" width="214.6" height="18" rx="2" fill="#e3d5be"/>
+<text x="924.7675" y="310.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">GET /overview /worklist /policy</text>
+<path d="M430 205 V253" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="393.2" y="221" width="73.6" height="18" rx="2" fill="#1a9a86"/>
+<text x="430" y="233.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">/api/ar/*</text>
+<path d="M710 205 V253" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="673.2" y="221" width="73.6" height="18" rx="2" fill="#ee6a55"/>
+<text x="710" y="233.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">/api/ap/*</text>
+<path d="M990 205 V253" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="950.0" y="221" width="80.0" height="18" rx="2" fill="#e3d5be"/>
+<text x="990" y="233.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">GET /api/*</text>
+<rect x="330.0" y="380" width="200" height="80" rx="4" fill="#ecdfca"/>
+<text x="430" y="404" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">AR_TOOL.PY</text>
+<text x="430" y="423" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">features -&gt; risk -&gt; RL action</text>
+<text x="430" y="438" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">-&gt; tone -&gt; expected pay date</text>
+<rect x="610.0" y="380" width="200" height="80" rx="4" fill="#ecdfca"/>
+<text x="710" y="404" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">AP_TOOL.PY</text>
+<text x="710" y="423" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">3-way match · tolerances</text>
+<text x="710" y="438" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">approve / partial / reject</text>
+<rect x="890.0" y="380" width="200" height="80" rx="4" fill="#ecdfca"/>
+<text x="990" y="404" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">DRAFTS.PY</text>
+<text x="990" y="423" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">prompt builder</text>
+<text x="990" y="438" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">template fallback if no key</text>
+<rect x="1170.0" y="380" width="200" height="80" rx="4" stroke="#a8998a" stroke-dasharray="4 3" fill="#f8f2e7"/>
+<text x="1270" y="404" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">CLAUDE API</text>
+<text x="1270" y="423" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">claude-opus-5-6</text>
+<text x="1270" y="438" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">JSON-schema output</text>
+<path d="M430 330 V378" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<path d="M710 330 V378" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<path d="M810.0 420 H888.0" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="826.0" y="411" width="48.0" height="18" rx="2" fill="#e3d5be"/>
+<text x="850" y="423.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">email</text>
+<path d="M1090.0 420 H1168.0" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="1096.4" y="411" width="67.2" height="18" rx="2" fill="#e3d5be"/>
+<text x="1130" y="423.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">API call</text>
+<path d="M490 460 V476 H990 V462" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="750.0" y="467" width="80.0" height="18" rx="2" fill="#1a9a86"/>
+<text x="790" y="479.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">draft(ctx)</text>
+<path d="M770 380 V364 H1270 V378" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="978.0" y="355" width="144.1" height="18" rx="2" fill="#ee6a55"/>
+<text x="1050" y="367.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">extract invoice text</text>
+<path d="M1090.0 292 H1420 V745 H1372.0" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="1383.2" y="551" width="73.6" height="18" rx="2" fill="#e3d5be"/>
+<text x="1420" y="563.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">read JSON</text>
+<rect x="330.0" y="505" width="1040" height="130" rx="4" fill="none" stroke="#a8998a" stroke-dasharray="4 3"/>
+<rect x="330.0" y="525" width="200" height="92" rx="4" fill="#ecdfca"/>
+<text x="430" y="549" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">RISK MODEL</text>
+<text x="430" y="568" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">logistic regression</text>
+<text x="430" y="583" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">7 leak-free features</text>
+<text x="430" y="598" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">P(paid 30+ days late)</text>
+<rect x="610.0" y="525" width="200" height="92" rx="4" fill="#ecdfca"/>
+<text x="710" y="549" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">DAYS-LATE MODEL</text>
+<text x="710" y="568" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">HistGradientBoosting</text>
+<text x="710" y="583" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">regressor</text>
+<text x="710" y="598" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">-&gt; expected pay date</text>
+<rect x="890.0" y="525" width="200" height="92" rx="4" fill="#ecdfca"/>
+<text x="990" y="549" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">Q-LEARNING AGENT</text>
+<text x="990" y="568" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">162 states × 5 actions</text>
+<text x="990" y="583" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">wait · email · whatsapp</text>
+<text x="990" y="598" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">call · escalate</text>
+<rect x="1170.0" y="525" width="200" height="92" rx="4" fill="#ecdfca"/>
+<text x="1270" y="549" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">TONE BANDIT</text>
+<text x="1270" y="568" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">Thompson sampling</text>
+<text x="1270" y="583" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">Beta(a,b) per segment</text>
+<text x="1270" y="598" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">× risk bucket</text>
+<path d="M370 460 V503" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="307.6" y="481" width="124.9" height="18" rx="2" fill="#1a9a86"/>
+<text x="370" y="493.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">p · Q(s,·) · tone</text>
+<rect x="330.0" y="700" width="200" height="90" rx="4" fill="#ecdfca"/>
+<text x="430" y="724" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">DATA.PY</text>
+<text x="430" y="743" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">synthetic ledger</text>
+<text x="430" y="758" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">140 customers</text>
+<text x="430" y="773" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">22-44 invoices each</text>
+<rect x="610.0" y="700" width="200" height="90" rx="4" fill="#ecdfca"/>
+<text x="710" y="724" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">RISK.PY</text>
+<text x="710" y="743" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">time-split train / test</text>
+<text x="710" y="758" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">150-day censor gap</text>
+<text x="710" y="773" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">AUC 0.697 vs 0.682 naive</text>
+<rect x="890.0" y="700" width="200" height="90" rx="4" fill="#ecdfca"/>
+<text x="990" y="724" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">RL.PY SIMULATOR</text>
+<text x="990" y="743" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">weekly MDP · 12-wk horizon</text>
+<text x="990" y="758" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">1M episodes, eps-greedy</text>
+<text x="990" y="773" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">beats rule policy</text>
+<rect x="1170.0" y="700" width="200" height="90" rx="4" fill="#ecdfca"/>
+<text x="1270" y="724" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11.5" fill="#4f453b" text-anchor="middle" letter-spacing="1.6" font-weight="400">ARTIFACTS/</text>
+<text x="1270" y="743" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">models.pkl</text>
+<text x="1270" y="758" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">overview · worklist</text>
+<text x="1270" y="773" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#8a7d6e" text-anchor="middle" letter-spacing="0" font-weight="400">policy · bandit .json</text>
+<path d="M530.0 745 H608.0" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<path d="M810.0 745 H888.0" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<path d="M1090.0 745 H1168.0" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<path d="M1270 700 V637" fill="none" stroke="#a8998a" stroke-width="1" marker-end="url(#ah)"/>
+<rect x="1214.0" y="659" width="112.1" height="18" rx="2" fill="#e3d5be"/>
+<text x="1270" y="671.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">load at startup</text>
+<rect x="542.8" y="721" width="54.4" height="18" rx="2" fill="#e3d5be"/>
+<text x="570" y="733.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">ledger</text>
+<rect x="819.6" y="721" width="60.8" height="18" rx="2" fill="#e3d5be"/>
+<text x="850" y="733.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">p(late)</text>
+<rect x="1099.6" y="721" width="60.8" height="18" rx="2" fill="#e3d5be"/>
+<text x="1130" y="733.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">Q-table</text>
+<rect x="50.8" y="863" width="118.5" height="18" rx="2" fill="#1a9a86"/>
+<text x="110" y="875.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">collections · AR</text>
+<rect x="230.4" y="863" width="99.3" height="18" rx="2" fill="#ee6a55"/>
+<text x="280" y="875.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="0" font-weight="400">payables · AP</text>
+<rect x="400.4" y="863" width="99.3" height="18" rx="2" fill="#e3d5be"/>
+<text x="450" y="875.8" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10.5" fill="#6b5e50" text-anchor="middle" letter-spacing="0" font-weight="400">shared · data</text>
+<text x="1460" y="876" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#8a7d6e" text-anchor="end" letter-spacing="0" font-weight="400">dashed = external or grouping</text>
+</svg>
